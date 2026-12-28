@@ -1,20 +1,20 @@
 # Bias
 
-A tape-machine view for the TASCAM Model 2400, on the Mac. A meter bridge of every channel against the recorder's 24 tracks, a deck and counter that follow the recorder, Audio Unit inserts on the strips that print to the SD card, Bias Tape (our own multitrack tape model) in the tape slot, markers and takes against the recorder's timecode, MIDI control of the plugins, and an MCP server so an agent can work the session. The 2400's own recorder stays the tape machine; Bias follows it.
+A tape-machine view for the TASCAM Model 12, 16, 24 and 2400, on the Mac. A meter bridge of every channel against the recorder's tracks, a deck and counter that follow the recorder, Audio Unit inserts on the strips that print to the SD card, Bias Tape (our own multitrack tape model) in the tape slot, markers and takes against the recorder's timecode, MIDI control of the plugins, and an MCP server so an agent can work the session. The mixer's own recorder stays the tape machine; Bias follows it.
 
 This repository holds the downloads and release notes. Bias's source is not published; the "Source code" archives GitHub attaches to each release contain only this README.
 
-**[Download Bias for Mac](https://github.com/Symbia-Labs/bias-releases/releases)** — the newest build is at the top; open the DMG and drag Bias to Applications.
+**[Get Bias on the Mac App Store](https://apps.apple.com/app/id6817483036)** — $9.99, one-time purchase. The builds under [releases](https://github.com/Symbia-Labs/bias-releases/releases) are earlier betas and support only the Model 2400.
 
 ## Requirements
 
 - macOS 13 or later, on Apple Silicon or Intel (one universal app, from 1.0.0-rc.3).
-- A TASCAM Model 2400 connected to the Mac by USB.
+- A TASCAM Model 12, 16, 24 or 2400 connected to the Mac by USB. The beta builds need a Model 2400.
 - Audio Unit effects on the Mac for the inserts.
 
 ## Installing
 
-Bias is signed with our Developer ID and notarized by Apple, so it opens without a Gatekeeper warning.
+These steps are for the beta builds. They are signed with our Developer ID and notarized by Apple, so they open without a Gatekeeper warning.
 
 1. Open the DMG and drag **Bias** to Applications.
 2. On first launch macOS asks to let Bias use the **microphone**. Click **Allow**. The inserts run on the 2400's USB channels, which macOS treats as audio input.
@@ -23,7 +23,7 @@ Builds downloaded before September 21, 2026 were unsigned. Installing a signed b
 
 ## Before using inserts
 
-Each strip's **INPUT SEL** and **REC OUT** switches decide what Bias hears, what the strip plays and what goes to tape.
+On the Model 2400, each strip's **INPUT SEL** and **REC OUT** switches decide what Bias hears, what the strip plays and what goes to tape. For the other mixers, see the [documentation](https://www.symbia-labs.com/bias/docs/). On a mixer with an MTR/USB SEND POINT menu, set every channel to PRE CMP before arming, or the channel feeds back.
 
 | Goal | INPUT SEL | REC OUT |
 | --- | --- | --- |
@@ -35,7 +35,7 @@ Each strip's **INPUT SEL** and **REC OUT** switches decide what Bias hears, what
 
 ## Beta terms
 
-Everything in Bias is free until the end of the beta, the date shown under the gear at the top right → **License** (December 31, 2026). After that Bias keeps working, and License has a link to buy a key: $19.99, activating up to three Macs. Nothing is locked either way.
+Everything in the beta builds is free until the end of the beta, the date shown under the gear at the top right → **License** (December 31, 2026). After that they keep working. Nothing is locked either way.
 
 Builds before 1.0.0-rc.2 stop working on their date; install a newer one from this page.
 
